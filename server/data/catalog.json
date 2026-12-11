@@ -1,0 +1,482 @@
+[
+  {
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "bsb_millennium",
+    "section": "foryou",
+    "stem": "01_foryou_bsb_iwantitthatway"
+  },
+  {
+    "title": "Everybody (Backstreet's Back)",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back",
+    "cover": "bsb_backstreets",
+    "section": "foryou",
+    "stem": "02_foryou_bsb_everybody"
+  },
+  {
+    "title": "Shape of My Heart",
+    "artist": "Backstreet Boys",
+    "album": "Black & Blue",
+    "cover": "bsb_blackblue",
+    "section": "foryou",
+    "stem": "03_foryou_bsb_shapeofmyheart"
+  },
+  {
+    "title": "I'll Never Break Your Heart",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back",
+    "cover": "bsb_backstreets",
+    "section": "foryou",
+    "stem": "04_foryou_bsb_illneverbreakyourheart"
+  },
+  {
+    "title": "My Love",
+    "artist": "Westlife",
+    "album": "Coast to Coast",
+    "cover": "westlife_coast",
+    "section": "foryou",
+    "stem": "05_foryou_westlife_mylove"
+  },
+  {
+    "title": "Flying Without Wings",
+    "artist": "Westlife",
+    "album": "Westlife",
+    "cover": "westlife_debut",
+    "section": "foryou",
+    "stem": "06_foryou_westlife_flyingwithoutwings"
+  },
+  {
+    "title": "You Raise Me Up",
+    "artist": "Westlife",
+    "album": "Face to Face",
+    "cover": "westlife_facetoface",
+    "section": "foryou",
+    "stem": "07_foryou_westlife_raisemeup"
+  },
+  {
+    "title": "Unbreakable",
+    "artist": "Westlife",
+    "album": "Unbreakable",
+    "cover": "westlife_unbreakable",
+    "section": "foryou",
+    "stem": "08_foryou_westlife_unbreakable"
+  },
+  {
+    "title": "Swear It Again",
+    "artist": "Westlife",
+    "album": "Westlife",
+    "cover": "westlife_debut",
+    "section": "foryou",
+    "stem": "09_foryou_westlife_swearitagain"
+  },
+  {
+    "title": "Queen of My Heart",
+    "artist": "Westlife",
+    "album": "World of Our Own",
+    "cover": "westlife_world",
+    "section": "foryou",
+    "stem": "10_foryou_westlife_queenofmyheart"
+  },
+  {
+    "title": "Larger Than Life",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "bsb_millennium",
+    "section": "daily30",
+    "stem": "11_daily30_bsb_largerthanlife"
+  },
+  {
+    "title": "Show Me the Meaning of Being Lonely",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "cover": "bsb_millennium",
+    "section": "daily30",
+    "stem": "12_daily30_bsb_showmethemeaning"
+  },
+  {
+    "title": "As Long As You Love Me",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back",
+    "cover": "bsb_backstreets",
+    "section": "daily30",
+    "stem": "13_daily30_bsb_aslongasyouloveme"
+  },
+  {
+    "title": "Quit Playing Games (With My Heart)",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back",
+    "cover": "bsb_backstreets",
+    "section": "daily30",
+    "stem": "14_daily30_bsb_quitplayinggames"
+  },
+  {
+    "title": "Incomplete",
+    "artist": "Backstreet Boys",
+    "album": "Never Gone",
+    "cover": "bsb_nevergone",
+    "section": "daily30",
+    "stem": "15_daily30_bsb_incomplete"
+  },
+  {
+    "title": "All I Have to Give",
+    "artist": "Backstreet Boys",
+    "album": "Backstreet's Back",
+    "cover": "bsb_backstreets",
+    "section": "daily30",
+    "stem": "16_daily30_bsb_allihavetogive"
+  },
+  {
+    "title": "Fool Again",
+    "artist": "Westlife",
+    "album": "Coast to Coast",
+    "cover": "westlife_coast",
+    "section": "daily30",
+    "stem": "17_daily30_westlife_foolagain"
+  },
+  {
+    "title": "Seasons in the Sun",
+    "artist": "Westlife",
+    "album": "Westlife",
+    "cover": "westlife_debut",
+    "section": "daily30",
+    "stem": "18_daily30_westlife_seasonsinthesun"
+  },
+  {
+    "title": "Uptown Girl",
+    "artist": "Westlife",
+    "album": "World of Our Own",
+    "cover": "westlife_world",
+    "section": "daily30",
+    "stem": "19_daily30_westlife_uptowngirl"
+  },
+  {
+    "title": "Mandy",
+    "artist": "Westlife",
+    "album": "Turnaround",
+    "cover": "westlife_turnaround",
+    "section": "daily30",
+    "stem": "20_daily30_westlife_mandy"
+  },
+  {
+    "title": "自作多情",
+    "artist": "周慧敏",
+    "album": "自作多情",
+    "cover": "vivi_autumn",
+    "section": "radio",
+    "stem": "21_radio_vivi_zizuoqingduoqing"
+  },
+  {
+    "title": "最爱",
+    "artist": "周慧敏",
+    "album": "最爱",
+    "cover": "vivi_autumn",
+    "section": "radio",
+    "stem": "22_radio_vivi_zuiai"
+  },
+  {
+    "title": "痴心换情深",
+    "artist": "周慧敏",
+    "album": "痴心换情深",
+    "cover": "vivi_autumn",
+    "section": "radio",
+    "stem": "23_radio_vivi_chixinhuanqingshen"
+  },
+  {
+    "title": "天荒爱未老",
+    "artist": "周慧敏",
+    "album": "天荒爱未老",
+    "cover": "vivi_autumn",
+    "section": "radio",
+    "stem": "24_radio_vivi_tianhuangaiweilao"
+  },
+  {
+    "title": "无言感激",
+    "artist": "谭咏麟",
+    "album": "第一滴泪",
+    "cover": "alan_whee",
+    "section": "radio",
+    "stem": "25_radio_alan_wuyanganji"
+  },
+  {
+    "title": "讲不出再见",
+    "artist": "谭咏麟",
+    "album": "梦幻舞台",
+    "cover": "alan_trap",
+    "section": "radio",
+    "stem": "26_radio_alan_jiangbuchuzaijian"
+  },
+  {
+    "title": "爱情陷阱",
+    "artist": "谭咏麟",
+    "album": "爱情陷阱",
+    "cover": "alan_whee",
+    "section": "radio",
+    "stem": "27_radio_alan_aiqingxianjing"
+  },
+  {
+    "title": "朋友",
+    "artist": "谭咏麟",
+    "album": "暴风女神",
+    "cover": "alan_promise",
+    "section": "radio",
+    "stem": "28_radio_alan_pengyou"
+  },
+  {
+    "title": "水中花",
+    "artist": "谭咏麟",
+    "album": "让爱继续",
+    "cover": "alan_promise",
+    "section": "radio",
+    "stem": "29_radio_alan_shuizhonghua"
+  },
+  {
+    "title": "一生中最爱",
+    "artist": "谭咏麟",
+    "album": "情人",
+    "cover": "alan_trap",
+    "section": "radio",
+    "stem": "30_radio_alan_yishengzhongzuiai"
+  },
+  {
+    "title": "傻女",
+    "artist": "陈慧娴",
+    "album": "傻女",
+    "cover": "priscilla_silly",
+    "section": "radio",
+    "stem": "31_radio_priscilla_shanv"
+  },
+  {
+    "title": "千千阙歌",
+    "artist": "陈慧娴",
+    "album": "千千阙歌",
+    "cover": "priscilla_thousands",
+    "section": "radio",
+    "stem": "32_radio_priscilla_qianqianquge"
+  },
+  {
+    "title": "夜机",
+    "artist": "陈慧娴",
+    "album": "夜机",
+    "cover": "priscilla_thousands",
+    "section": "radio",
+    "stem": "33_radio_priscilla_yeji"
+  },
+  {
+    "title": "飘雪",
+    "artist": "陈慧娴",
+    "album": "飘雪",
+    "cover": "priscilla_silly",
+    "section": "radio",
+    "stem": "34_radio_priscilla_piaoxue"
+  },
+  {
+    "title": "夏日倾情",
+    "artist": "黎明",
+    "album": "夏日倾情",
+    "cover": "leon_summer",
+    "section": "radio",
+    "stem": "35_radio_leon_xiariqingqing"
+  },
+  {
+    "title": "我的亲爱",
+    "artist": "黎明",
+    "album": "我的亲爱",
+    "cover": "leon_dear",
+    "section": "radio",
+    "stem": "36_radio_leon_wodeqinai"
+  },
+  {
+    "title": "Attention",
+    "artist": "Charlie Puth",
+    "album": "Voicenotes",
+    "cover": "charlie_voice",
+    "section": "radio",
+    "stem": "37_radio_charlie_attention"
+  },
+  {
+    "title": "We Don't Talk Anymore",
+    "artist": "Charlie Puth",
+    "album": "Nine Track Mind",
+    "cover": "charlie_nine",
+    "section": "radio",
+    "stem": "38_radio_charlie_wedonttalkanymore"
+  },
+  {
+    "title": "See You Again",
+    "artist": "Charlie Puth",
+    "album": "Nine Track Mind",
+    "cover": "charlie_nine",
+    "section": "radio",
+    "stem": "39_radio_charlie_seeyouagain"
+  },
+  {
+    "title": "One Call Away",
+    "artist": "Charlie Puth",
+    "album": "Nine Track Mind",
+    "cover": "charlie_nine",
+    "section": "radio",
+    "stem": "40_radio_charlie_onecallaway"
+  },
+  {
+    "title": "Sorry",
+    "artist": "Justin Bieber",
+    "album": "Purpose",
+    "cover": "justin_purpose",
+    "section": "radio",
+    "stem": "41_radio_justin_sorry"
+  },
+  {
+    "title": "Love Yourself",
+    "artist": "Justin Bieber",
+    "album": "Purpose",
+    "cover": "justin_purpose",
+    "section": "radio",
+    "stem": "42_radio_justin_loveyourself"
+  },
+  {
+    "title": "Stay",
+    "artist": "Justin Bieber",
+    "album": "Justice",
+    "cover": "justin_justice",
+    "section": "radio",
+    "stem": "43_radio_justin_stay"
+  },
+  {
+    "title": "Baby",
+    "artist": "Justin Bieber",
+    "album": "My World 2.0",
+    "cover": "justin_changes",
+    "section": "radio",
+    "stem": "44_radio_justin_baby"
+  },
+  {
+    "title": "Peaches",
+    "artist": "Justin Bieber",
+    "album": "Justice",
+    "cover": "justin_justice",
+    "section": "radio",
+    "stem": "45_radio_justin_peaches"
+  },
+  {
+    "title": "一场游戏一场梦",
+    "artist": "王杰",
+    "album": "一场游戏一场梦",
+    "cover": "wangjie_dream",
+    "section": "radio",
+    "stem": "46_radio_wangjie_yichangyouxi"
+  },
+  {
+    "title": "不浪漫罪名",
+    "artist": "王杰",
+    "album": "万岁",
+    "cover": "wangjie_past",
+    "section": "radio",
+    "stem": "47_radio_wangjie_bulangmanzuiming"
+  },
+  {
+    "title": "英雄泪",
+    "artist": "王杰",
+    "album": "英雄泪",
+    "cover": "wangjie_hero",
+    "section": "radio",
+    "stem": "48_radio_wangjie_yingxionglei"
+  },
+  {
+    "title": "忘了你忘了我",
+    "artist": "王杰",
+    "album": "忘了你忘了我",
+    "cover": "wangjie_dream",
+    "section": "radio",
+    "stem": "49_radio_wangjie_wangleniwangleniwo"
+  },
+  {
+    "title": "谁明浪子心",
+    "artist": "王杰",
+    "album": "谁明浪子心",
+    "cover": "wangjie_past",
+    "section": "radio",
+    "stem": "50_radio_wangjie_shuiminglangzixin"
+  },
+  {
+    "title": "海阔天空",
+    "artist": "Beyond",
+    "album": "乐与怒",
+    "cover": "beyond_bigland",
+    "section": "radio",
+    "stem": "51_radio_beyond_haikuotiankong"
+  },
+  {
+    "title": "光辉岁月",
+    "artist": "Beyond",
+    "album": "命运派对",
+    "cover": "beyond_glory",
+    "section": "radio",
+    "stem": "52_radio_beyond_guanghuisuiyue"
+  },
+  {
+    "title": "真的爱你",
+    "artist": "Beyond",
+    "album": "Beyond IV",
+    "cover": "beyond_love",
+    "section": "radio",
+    "stem": "53_radio_beyond_zhendeaini"
+  },
+  {
+    "title": "大地",
+    "artist": "Beyond",
+    "album": "现代舞台",
+    "cover": "beyond_wanderer",
+    "section": "radio",
+    "stem": "54_radio_beyond_dadi"
+  },
+  {
+    "title": "喜欢你",
+    "artist": "Beyond",
+    "album": "秘密警察",
+    "cover": "beyond_love",
+    "section": "radio",
+    "stem": "55_radio_beyond_xihuanni"
+  },
+  {
+    "title": "冷雨夜",
+    "artist": "Beyond",
+    "album": "现代舞台",
+    "cover": "beyond_wanderer",
+    "section": "radio",
+    "stem": "56_radio_beyond_lengyuye"
+  },
+  {
+    "title": "Pull Up",
+    "artist": "蔡徐坤",
+    "album": "Pull Up",
+    "cover": "caixukun_pullup",
+    "section": "radio",
+    "stem": "57_radio_caixukun_pullup"
+  },
+  {
+    "title": "Young",
+    "artist": "蔡徐坤",
+    "album": "Young",
+    "cover": "caixukun_young",
+    "section": "radio",
+    "stem": "58_radio_caixukun_young"
+  },
+  {
+    "title": "情人",
+    "artist": "蔡徐坤",
+    "album": "情人",
+    "cover": "caixukun_pullup",
+    "section": "radio",
+    "stem": "59_radio_caixukun_qingren"
+  },
+  {
+    "title": "Wait Wait Wait",
+    "artist": "蔡徐坤",
+    "album": "Wait Wait Wait",
+    "cover": "caixukun_young",
+    "section": "radio",
+    "stem": "60_radio_caixukun_waitwaitwait"
+  }
+]

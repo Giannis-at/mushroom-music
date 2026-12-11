@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="蘑菇音乐">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B6BFF"/>
+      <stop offset="0.55" stop-color="#6B42F0"/>
+      <stop offset="1" stop-color="#3A1BB5"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F3FF"/>
+      <stop offset="1" stop-color="#CBB6FF"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EFE7FF"/>
+      <stop offset="1" stop-color="#BDA5FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.15" r="0.85">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 紫色渐变底，铺满画布以满足 maskable 图标要求 -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="200" cy="104" r="230" fill="url(#glow)"/>
+
+  <!-- 蘑菇菌盖 -->
+  <path d="M256 92C157 92 84 154 84 230c0 34 25 57 60 57h224c35 0 60-23 60-57 0-76-73-138-172-138Z"
+        fill="url(#cap)"/>
+  <path d="M102 258c26 18 60 29 94 29h120c34 0 68-11 94-29"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 菌盖斑点 -->
+  <ellipse cx="180" cy="196" rx="23" ry="16" transform="rotate(-18 180 196)" fill="#6A47E8" opacity="0.34"/>
+  <ellipse cx="286" cy="154" rx="16" ry="12" transform="rotate(-12 286 154)" fill="#6A47E8" opacity="0.3"/>
+  <ellipse cx="334" cy="222" rx="20" ry="14" transform="rotate(16 334 222)" fill="#6A47E8" opacity="0.3"/>
+  <ellipse cx="236" cy="122" rx="11" ry="8" fill="#6A47E8" opacity="0.24"/>
+
+  <!-- 蘑菇菌柄 -->
+  <rect x="218" y="272" width="76" height="152" rx="38" fill="url(#stem)"/>
+  <path d="M238 402v-58" fill="none" stroke="#8B6BFF" stroke-opacity="0.3" stroke-width="7" stroke-linecap="round"/>
+</svg>

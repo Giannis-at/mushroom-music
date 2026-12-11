@@ -1,0 +1,20 @@
+{
+  "name": "蘑菇音乐",
+  "short_name": "蘑菇音乐",
+  "description": "蘑菇音乐移动端：发现、搜索、收藏与离线播放界面",
+  "lang": "zh-CN",
+  "start_url": "/m/",
+  "scope": "/m/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0a0713",
+  "background_color": "#0a0713",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mushroom-music
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: MUSHROOM_DATA_DIR
+        value: /app/server/data

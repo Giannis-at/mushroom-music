@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mk-cap" x1="32" y1="12" x2="32" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b79bff"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <linearGradient id="mk-stem" x1="32" y1="35" x2="32" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff7e8"/>
+      <stop offset="1" stop-color="#ffd9c4"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 31.9C8 20.9 18.7 12 32 12s24 8.9 24 19.9c0 3.6-2.7 5.5-6.2 5.5-2.2 0-3.5-1.2-5.6-1.2-2.2 0-3.7 1.7-6.1 1.7-2.4 0-3.9-1.5-6.1-1.5-2.2 0-3.7 1.5-6.1 1.5-2.4 0-3.9-1.7-6.1-1.7-2.1 0-3.3 1.2-5.6 1.2C10.7 37.4 8 35.5 8 31.9Z" fill="url(#mk-cap)"/>
+  <path d="M27.6 35.4h8.8v12.5c0 3.3-1.9 5.6-4.4 5.6s-4.4-2.3-4.4-5.6V35.4Z" fill="url(#mk-stem)"/>
+  <ellipse cx="21.8" cy="27" rx="4.4" ry="3.3" fill="#ffffff" opacity="0.68" transform="rotate(-16 21.8 27)"/>
+  <ellipse cx="34.8" cy="21.6" rx="2.9" ry="2.2" fill="#ffffff" opacity="0.55"/>
+  <ellipse cx="43.8" cy="28.8" rx="3.4" ry="2.5" fill="#ffffff" opacity="0.45" transform="rotate(14 43.8 28.8)"/>
+  <circle cx="30" cy="45.6" r="1.2" fill="#5b4a8c"/>
+  <circle cx="34.4" cy="45.6" r="1.2" fill="#5b4a8c"/>
+  <path d="M30.2 49c1 1 2.9 1 3.9 0" fill="none" stroke="#5b4a8c" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
